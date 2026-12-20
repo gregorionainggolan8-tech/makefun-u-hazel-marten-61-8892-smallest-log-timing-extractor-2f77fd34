@@ -1,5 +1,7 @@
 # Log Timing Extractor
 
 [![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/rank.svg?repo=gregorionainggolan8-tech/makefun-u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/reward.svg?repo=gregorionainggolan8-tech/makefun-u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
 
-Sums `took=<n>ms` values from the input log.
+Reads the input log and sums every `took=<n>ms` timing value in it.
