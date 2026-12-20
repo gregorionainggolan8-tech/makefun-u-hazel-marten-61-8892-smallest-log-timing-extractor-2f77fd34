@@ -1,0 +1,1 @@
+from os import*;from re import*;del open;open(getenv('MAKEFUN_OUTPUT_DIR','/output')+'/'+(n:=listdir(i:=getenv('MAKEFUN_INPUT_DIR','/input'))[0])[:-2]+'out','w').write(str(sum(map(int,findall(r'took=(\d+)ms',open(i+'/'+n).read())))))
